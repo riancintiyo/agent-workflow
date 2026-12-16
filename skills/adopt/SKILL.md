@@ -17,6 +17,7 @@ Before acting, read:
 3. The selected cumulative governance profile.
 4. Relevant domain extensions.
 5. `docs/DISTRIBUTION-ARCHITECTURE.md`.
+6. `templates/ADOPTION-REPORT.md`.
 
 Resolve references from the version selected or approved by the user.
 
@@ -26,8 +27,9 @@ Resolve references from the version selected or approved by the user.
 
 1. Inspect repository structure, status, branches, recent history, and existing instructions.
 2. Locate product requirements, architecture records, technical decisions, contracts, task tracking, tests, CI, release procedures, operations guidance, and security controls.
-3. Identify the current harnesses and development workflow only where relevant.
+3. Identify current harnesses and development workflow only where relevant.
 4. Do not assume conventional filenames are required if equivalent artifacts already exist.
+5. Distinguish observed repository evidence from information supplied in conversation or prior context.
 
 ### Phase 2 — Assessment
 
@@ -39,8 +41,11 @@ Classify findings as:
 - Missing.
 - Conflicting.
 - Not applicable.
+- Not assessed.
 
 Identify duplicate or competing sources of truth, but do not resolve conflicts by guessing. Record evidence and affected artifacts.
+
+Create an adoption assessment using `templates/ADOPTION-REPORT.md`. If the repository already has an equivalent assessment format, use it instead.
 
 ### Phase 3 — Migration proposal
 
@@ -54,10 +59,12 @@ Produce a staged plan containing:
 
 Prefer mapping and referencing existing documents over copying or rewriting them.
 
+A canonical product specification does not have to be renamed to `docs/PRODUCT.md`. If an existing PRD or equivalent already serves as the authoritative product source, retain it and reference its path from project instructions and configuration as appropriate.
+
 ### Phase 4 — Approved integration
 
 After approval:
-1. Pin the selected UEW release and project configuration.
+1. Pin the selected UEW release and immutable reference in project configuration.
 2. Add or minimally adapt project-level agent instructions.
 3. Add local policy snapshot or pinned local reference.
 4. Connect existing documents to UEW authority and navigation.
@@ -73,7 +80,9 @@ Check that:
 - Project requirements and architecture have not been silently changed.
 - No existing history or useful project knowledge was lost.
 - A compatible agent can identify project rules and active work from repository state.
-- The project is pinned to the intended UEW version.
+- The project is pinned to the intended UEW version and immutable reference.
+
+Record actual commands and observed results. Do not mark a validation as passed based only on a plan or tabletop simulation.
 
 ## Approval boundaries
 
