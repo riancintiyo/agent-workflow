@@ -5,12 +5,20 @@
   "description": "Project-level configuration for consuming a pinned Universal Engineering Workflow release.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["uew"],
+  "required": [
+    "uew"
+  ],
   "properties": {
     "uew": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["version", "source", "profile", "extensions"],
+      "required": [
+        "version",
+        "source",
+        "ref",
+        "profile",
+        "extensions"
+      ],
       "properties": {
         "version": {
           "type": "string",
@@ -24,11 +32,16 @@
         },
         "ref": {
           "type": "string",
-          "description": "Immutable Git tag or commit SHA resolved for this project."
+          "description": "Immutable Git commit SHA or release tag resolved for this project. Prefer a full commit SHA for reproducibility.",
+          "minLength": 7
         },
         "profile": {
           "type": "string",
-          "enum": ["A", "B", "C"]
+          "enum": [
+            "A",
+            "B",
+            "C"
+          ]
         },
         "extensions": {
           "type": "array",
@@ -41,7 +54,9 @@
         "task_management": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["provider"],
+          "required": [
+            "provider"
+          ],
           "properties": {
             "provider": {
               "type": "string",
@@ -54,7 +69,10 @@
         },
         "policy_snapshot": {
           "type": "string",
-          "enum": ["vendored", "reference"],
+          "enum": [
+            "vendored",
+            "reference"
+          ],
           "default": "vendored",
           "description": "Whether applicable UEW policy files are copied into the project or referenced from a locally available pinned installation."
         },
