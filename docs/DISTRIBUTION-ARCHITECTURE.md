@@ -155,7 +155,7 @@ It MUST:
 2. Identify existing product, architecture, decision, task, quality, release, and security records.
 3. Map existing artifacts to UEW concepts without assuming filenames must match.
 4. Identify gaps, conflicts, duplicated sources of truth, and risks.
-5. Propose a staged migration plan with impact and preservation notes.
+5. Produce an evidence-based adoption assessment using `templates/ADOPTION-REPORT.md` or an equivalent existing project format, then propose a staged migration plan with impact and preservation notes.
 6. Obtain owner approval before destructive changes, major restructuring, or changing project policy.
 7. Add the smallest set of UEW integration artifacts needed.
 8. Preserve existing history, implementation, task identifiers, and useful conventions.
