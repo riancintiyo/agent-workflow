@@ -26,8 +26,8 @@ Do not load every profile, extension, template, or skill for an ordinary task.
 
 | Component | Location | Status |
 |---|---|---|
-| Core specification | `specifications/CORE.md` | In development |
-| Profile A — Solo / MVP | `specifications/profiles/A-SOLO-MVP.md` | Draft baseline |
+| Core specification | `specifications/CORE.md` | Draft for validation |
+| Profile A — Solo / MVP | `specifications/profiles/A-SOLO-MVP.md` | Draft for validation |
 | Profile B — Production / Small Team | `specifications/profiles/B-PRODUCTION.md` | Planned |
 | Profile C — Multi-team / High Assurance | `specifications/profiles/C-HIGH-ASSURANCE.md` | Planned |
 | Distribution architecture | `docs/DISTRIBUTION-ARCHITECTURE.md` | Draft |
