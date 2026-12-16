@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/riancintiyo/agent-workflow/blob/main/schemas/project-config.schema.json",
+  "title": "UEW Project Configuration",
+  "description": "Project-level configuration for consuming a pinned Universal Engineering Workflow release.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["uew"],
+  "properties": {
+    "uew": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "source", "profile", "extensions"],
+      "properties": {
+        "version": {
+          "type": "string",
+          "description": "UEW semantic version, for example 0.1.0.",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9A-Za-z.-]+)?$"
+        },
+        "source": {
+          "type": "string",
+          "format": "uri",
+          "description": "Canonical UEW repository URL."
+        },
+        "ref": {
+          "type": "string",
+          "description": "Immutable Git tag or commit SHA resolved for this project."
+        },
+        "profile": {
+          "type": "string",
+          "enum": ["A", "B", "C"]
+        },
+        "extensions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          },
+          "uniqueItems": true
+        },
+        "task_management": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["provider"],
+          "properties": {
+            "provider": {
+              "type": "string",
+              "description": "Task-management implementation; use 'none' when no external tracker is selected."
+            },
+            "project": {
+              "type": "string"
+            }
+          }
+        },
+        "policy_snapshot": {
+          "type": "string",
+          "enum": ["vendored", "reference"],
+          "default": "vendored",
+          "description": "Whether applicable UEW policy files are copied into the project or referenced from a locally available pinned installation."
+        },
+        "adapters": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          },
+          "uniqueItems": true
+        }
+      }
+    }
+  }
+}
