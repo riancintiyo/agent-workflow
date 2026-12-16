@@ -1,0 +1,10 @@
+uew:
+  version: "0.1.0"
+  source: "https://github.com/riancintiyo/agent-workflow"
+  ref: "<full-immutable-commit-sha-or-release-tag>"
+  profile: A
+  extensions: []
+  task_management:
+    provider: none
+  policy_snapshot: vendored
+  adapters: []
