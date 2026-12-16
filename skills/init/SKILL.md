@@ -40,8 +40,8 @@ Ask one concise clarification when a required choice cannot safely be inferred.
 4. Propose the project configuration and minimal file plan.
 5. Create or update project artifacts only within the user's authorization.
 6. Generate a concise root `AGENTS.md` that points to local project policy and explains context-loading expectations.
-7. Generate `.uew/config.yml` conforming to the project configuration schema and include the applicable pinned policy snapshot when configured.
-8. Create only relevant project documents from templates. Do not create empty placeholders for irrelevant artifacts.
+7. Generate `.uew/config.yml` from `templates/project-config.yml`, conforming to `schemas/project-config.schema.json`, and include the applicable pinned policy snapshot.
+8. Generate `AGENTS.md` and only the relevant project documents using the templates under `templates/`; adapt paths to existing project conventions. Do not create empty placeholders for irrelevant artifacts.
 9. Establish a product baseline with the owner before substantial implementation.
 10. Summarize the configuration, files created, unresolved decisions, and next recommended action.
 
