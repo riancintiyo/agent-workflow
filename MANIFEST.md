@@ -34,7 +34,9 @@ Do not load every profile, extension, template, or skill for an ordinary task.
 | Project configuration contract | `schemas/project-config.schema.json` | Draft |
 | Initialization procedure | `skills/init/SKILL.md` | Draft |
 | Existing-project adoption procedure | `skills/adopt/SKILL.md` | Draft |
-| Project templates | `templates/` | Planned |
+| Adoption assessment template | `templates/ADOPTION-REPORT.md` | Draft |
+| Distribution validation scenarios | `tests/VALIDATION-SCENARIOS.md` | Tabletop simulation; execution pending |
+| Project templates | `templates/` | In development |
 | Harness adapters | `adapters/` | Planned |
 
 A status of Draft or Planned means the material is not yet a stable release contract.
@@ -65,5 +67,6 @@ When using this repository:
 - `VERSION` records the current development version.
 - Published releases MUST use immutable Git tags.
 - A consuming project SHOULD record both the semantic version and resolved commit SHA.
+- Until the first stable release exists, consuming projects MUST pin a full immutable commit SHA and identify the policy as draft.
 - Changes to normative requirements require a versioned release and migration notes.
 - Draft changes on the default branch are not automatically adopted by consuming projects.
