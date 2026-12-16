@@ -36,7 +36,7 @@ Do not load every profile, extension, template, or skill for an ordinary task.
 | Existing-project adoption procedure | `skills/adopt/SKILL.md` | Draft |
 | Adoption assessment template | `templates/ADOPTION-REPORT.md` | Draft |
 | Distribution validation scenarios | `tests/VALIDATION-SCENARIOS.md` | Tabletop simulation; execution pending |
-| Project templates | `templates/` | In development |
+| Project instruction template | `templates/AGENTS.md` | Draft |\n| Product template | `templates/PRODUCT.md` | Draft |\n| Architecture template | `templates/ARCHITECTURE.md` | Draft |\n| Decision log template | `templates/DECISIONS.md` | Draft |\n| Project configuration example | `templates/project-config.yml` | Draft |
 | Harness adapters | `adapters/` | Planned |
 
 A status of Draft or Planned means the material is not yet a stable release contract.
